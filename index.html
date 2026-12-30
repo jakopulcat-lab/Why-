@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зачем</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #d64516;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial Black', Impact, sans-serif;
+            overflow: hidden;
+        }
+        .game-frame {
+            width: 80vw;
+            max-width: 900px;
+            height: 60vh;
+            max-height: 550px;
+            background-color: #f6d52c;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        .ground-left {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 28%;
+            height: 22%;
+            background-color: #d64516;
+        }
+        .ground-right {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 28%;
+            height: 22%;
+            background-color: #d64516;
+        }
+        .platform-1 {
+            position: absolute;
+            bottom: 32%;
+            left: 36%;
+            width: 14%;
+            height: 4%;
+            background-color: #d64516;
+        }
+        .platform-2 {
+            position: absolute;
+            bottom: 40%;
+            left: 55%;
+            width: 14%;
+            height: 4%;
+            background-color: #d64516;
+        }
+        .player {
+            position: absolute;
+            bottom: 22%;
+            left: 10%;
+            width: 16px;
+            height: 30px;
+            background-color: #1a110b;
+        }
+        .door {
+            position: absolute;
+            bottom: 22%;
+            right: 12%;
+            width: 28px;
+            height: 44px;
+            border: 4px solid #1a110b;
+            border-bottom: none;
+        }
+        .door::after {
+            content: '';
+            position: absolute;
+            right: 4px;
+            top: 50%;
+            width: 4px;
+            height: 4px;
+            background-color: #1a110b;
+        }
+        .main-text {
+            font-size: clamp(64px, 12vw, 140px);
+            color: #1a110b;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            z-index: 2;
+            text-shadow: 4px 4px 0px #d64516;
+        }
+    </style>
+</head>
+<body>
+    <div class="game-frame">
+        <div class="main-text">Зачем</div>
+        <div class="platform-1"></div>
+        <div class="platform-2"></div>
+        <div class="player"></div>
+        <div class="door"></div>
+        <div class="ground-left"></div>
+        <div class="ground-right"></div>
+    </div>
+</body>
+</html>
